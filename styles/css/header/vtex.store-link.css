@@ -1,0 +1,17 @@
+.link--custom-header-link {
+  display: flex;
+  justify-content: flex-end;
+  text-decoration: none;
+  color: #f9f9f9;
+  font-size: 18px;
+  text-transform: uppercase;
+  transition: filter 1s ease;
+}
+
+.link--custom-header-link:visited {
+  text-decoration: none;
+}
+
+.link--custom-header-link:hover {
+  filter: drop-shadow(0 0 4px #e8e8e8);
+}

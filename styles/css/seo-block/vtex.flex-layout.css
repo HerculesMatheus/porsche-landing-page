@@ -1,0 +1,16 @@
+.flexRow--seo-block-row {
+  margin-bottom: 50px;
+}
+
+.flexRowContent--seo-block-row .flexCol--seo-block-col {
+  width: 80%;
+}
+
+.flexRowContent--seo-block-row
+  .stretchChildrenWidth
+  .flexCol--seo-block-col
+  .flexColChild--seo-block-col {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

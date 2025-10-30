@@ -1,0 +1,14 @@
+.flexRow--footer-row {
+  background-color: #d2d2d2;
+}
+
+.flexRowContent--footer-row .stretchChildrenWidth {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.flexRowContent--footer-row .stretchChildrenWidth .flexCol--footer-col {
+  display: flex;
+  align-items: flex-start;
+  padding: 0 20px;
+}

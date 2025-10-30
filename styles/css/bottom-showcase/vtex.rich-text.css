@@ -1,0 +1,13 @@
+.wrapper--bottom-showcase-text {
+  width: 60%;
+  text-wrap: wrap;
+}
+
+.paragraph--bottom-showcase-text {
+  color: #f9f9f9;
+  text-align: center;
+  font-weight: bold;
+  line-height: 150%;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}

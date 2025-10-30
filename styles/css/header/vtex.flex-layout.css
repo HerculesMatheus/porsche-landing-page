@@ -1,0 +1,16 @@
+.flexRow--custom-header-container {
+  width: 100%;
+  padding: 15px;
+  background-color: #212121;
+}
+
+.flexRow--custom-header-row-logo .stretchChildrenWidth {
+  width: 100%;
+  justify-content: start;
+  align-items: center;
+}
+
+.flexRow--custom-header-row-links {
+  display: flex;
+  align-items: center;
+}

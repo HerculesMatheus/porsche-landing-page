@@ -1,0 +1,32 @@
+{
+  "flex-layout.row#seo-block-row": {
+    "children": ["flex-layout.col#seo-block-col"],
+    "props": { "blockClass": "seo-block-row" }
+  },
+  "flex-layout.col#seo-block-col": {
+    "children": ["rich-text#seo-block-heading", "rich-text#seo-block-text"],
+    "props": { "blockClass": "seo-block-col" }
+  },
+  "rich-text#seo-block-heading": {
+    "props": {
+      "font": {
+        "desktop": "t-heading-2",
+        "mobile": "t-heading-5"
+      },
+      "text": "Para Quem Respira Carros: Porsche 911 Turbo S Cabriolet",
+      "textPosition": "CENTER",
+      "blockClass": "seo-block-heading"
+    }
+  },
+  "rich-text#seo-block-text": {
+    "props": {
+      "font": {
+        "desktop": "t-body",
+        "mobile": "t-small"
+      },
+      "text": "O Porsche 911 Turbo S Cabriolet acaba de chegar à nossa loja, e não é apenas um carro, é uma declaração. Com 650 cv de pura potência, aceleração de 0 a 100 km/h em apenas 2,8 segundos e um design que une **tradição** e **inovação**, este modelo é feito para quem vive a paixão por dirigir. Aqui, não vendemos carros: **conectamos** pessoas a máquinas que contam **histórias**. Se você é daqueles que escuta o ronco de um motor como música, venha conhecer de perto essa obra-prima da engenharia alemã. E ele está pronto para ser seu.",
+      "textPosition": "CENTER",
+      "blockClass": "seo-block-text"
+    }
+  }
+}

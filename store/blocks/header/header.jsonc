@@ -1,0 +1,73 @@
+{
+  "header": {
+    "blocks": ["header-layout.desktop", "header-layout.mobile"]
+  },
+  "header.full": {
+    "blocks": ["header-layout.desktop", "header-layout.mobile"]
+  },
+  "header-layout.desktop": {
+    "children": ["flex-layout.row#desktop"],
+    "props": {
+      "blockClass": "custom-header",
+      "justifyContent": "center"
+    }
+  },
+  "header-layout.mobile": {
+    "children": ["flex-layout.row#desktop"],
+    "props": {
+      "blockClass": "custom-header"
+    }
+  },
+  "flex-layout.row#desktop": {
+    "children": ["flex-layout.row#header-logo", "flex-layout.row#header-links"],
+    "props": {
+      "blockClass": "custom-header-container",
+      "justifyContent": "center"
+    }
+  },
+  "flex-layout.row#header-logo": {
+    "children": ["image#store-logo"],
+    "props": {
+      "blockClass": "custom-header-row-logo"
+    }
+  },
+  "image#store-logo": {
+    "props": {
+      "src": "assets/images/header/logo.svg",
+      "alt": "Logo da Loja",
+      "blockClass": "custom-header-logo"
+    }
+  },
+  "flex-layout.row#header-links": {
+    "children": [
+      "link#product-release-link",
+      "link#home-link",
+      "link#login-link"
+    ],
+    "props": {
+      "blockClass": "custom-header-row-links",
+      "justifyContent": "center"
+    }
+  },
+  "link#product-release-link": {
+    "props": {
+      "href": "/porsche-911-turbo-s",
+      "label": "911 Turbo S",
+      "blockClass": "custom-header-link"
+    }
+  },
+  "link#home-link": {
+    "props": {
+      "href": "/",
+      "label": "Home",
+      "blockClass": "custom-header-link"
+    }
+  },
+  "link#login-link": {
+    "props": {
+      "href": "/",
+      "label": "Login",
+      "blockClass": "custom-header-link"
+    }
+  }
+}

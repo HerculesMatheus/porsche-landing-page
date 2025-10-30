@@ -1,0 +1,13 @@
+.flexRow--bottom-showcase-row {
+  margin: 20px 0;
+  background-color: #212121;
+}
+
+.flexRow--bottom-showcase-row .container {
+  padding: 0;
+}
+
+.flexRowContent--bottom-showcase-row .bottom-showcase-content-row {
+  height: 100%;
+  width: 100%;
+}

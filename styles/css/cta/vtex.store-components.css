@@ -1,0 +1,33 @@
+.infoCardContainer--info-card-cta {
+  background-color: #d2d2d2;
+  padding: 0;
+}
+
+.infoCardHeadline--info-card-cta {
+  font-family: "Anton SC";
+  font-size: 30px;
+  text-transform: uppercase;
+  color: #212121;
+  margin-bottom: 30px;
+}
+
+.infoCardCallActionContainer--info-card-cta :global(.vtex-button) {
+  border-color: #212121;
+  background-color: #212121;
+}
+
+.infoCardCallActionContainer--info-card-cta :global(.vtex-button__label) {
+  color: #f9f9f9;
+  font-weight: bold;
+}
+
+.infoCardImageContainer--info-card-cta {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.infoCardImage--info-card-cta {
+  height: 100%;
+}

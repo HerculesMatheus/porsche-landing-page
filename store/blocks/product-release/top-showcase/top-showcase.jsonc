@@ -1,0 +1,31 @@
+{
+  "flex-layout.row#top-showcase-row": {
+    "children": [
+      "image#top-showcase-img-1",
+      "image#top-showcase-img-2",
+      "image#top-showcase-img-3"
+    ],
+    "props": { "blockClass": "top-showcase-row" }
+  },
+  "image#top-showcase-img-1": {
+    "props": {
+      "src": "assets/images/top-showcase/TURBO-911-CABRIOLET-HERO-DESKTOP-BACK-CLOSE.jpg",
+      "blockClass": "top-showcase-img",
+      "maxWidth": "95%"
+    }
+  },
+  "image#top-showcase-img-2": {
+    "props": {
+      "src": "assets/images/top-showcase/TURBO-911-CABRIOLET-HERO-DESKTOP-INTERIOR-SEATS.jpg",
+      "blockClass": "top-showcase-img",
+      "maxWidth": "95%"
+    }
+  },
+  "image#top-showcase-img-3": {
+    "props": {
+      "src": "assets/images/top-showcase/TURBO-911-CABRIOLET-HERO-DESKTOP-DIAGONAL.jpg",
+      "blockClass": "top-showcase-img",
+      "maxWidth": "95%"
+    }
+  }
+}

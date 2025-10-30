@@ -1,0 +1,16 @@
+.paragraph--seo-block-heading {
+  font-family: "Anton SC";
+  text-transform: uppercase;
+  color: #212121;
+  margin: 20px 0;
+}
+
+.paragraph--seo-block-text {
+  font-size: 20px;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: #212121;
+  line-height: 150%;
+  letter-spacing: 3px;
+  text-align: justify;
+}

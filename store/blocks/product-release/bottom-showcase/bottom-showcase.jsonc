@@ -1,0 +1,45 @@
+{
+  "flex-layout.row#bottom-showcase-row": {
+    "children": [
+      "rich-text#bottom-showcase-text-1",
+      "image#bottom-showcase-img-1",
+      "image#bottom-showcase-img-2",
+      "rich-text#bottom-showcase-text-2"
+    ],
+    "props": { "blockClass": "bottom-showcase-row" }
+  },
+  "image#bottom-showcase-img-1": {
+    "props": {
+      "src": "assets/images/bottom-showcase/TURBO-911-CABRIOLET-HERO-DESKTOP-INTERIOR.jpg",
+      "blockClass": "bottom-showcase-img"
+    }
+  },
+  "image#bottom-showcase-img-2": {
+    "props": {
+      "src": "assets/images/bottom-showcase/TURBO-911-CABRIOLET-HERO-DESKTOP-UPSIDE.jpg",
+      "blockClass": "bottom-showcase-img"
+    }
+  },
+  "rich-text#bottom-showcase-text-1": {
+    "props": {
+      "font": {
+        "desktop": "t-heading-5",
+        "mobile": "t-heading-5"
+      },
+      "text": "SOFISTICADO & ELEGANTE",
+      "textPosition": "CENTER",
+      "blockClass": "bottom-showcase-text"
+    }
+  },
+  "rich-text#bottom-showcase-text-2": {
+    "props": {
+      "font": {
+        "desktop": "t-heading-5",
+        "mobile": "t-heading-5"
+      },
+      "text": "POTENTE & ESTILOSO",
+      "textPosition": "CENTER",
+      "blockClass": "bottom-showcase-text"
+    }
+  }
+}

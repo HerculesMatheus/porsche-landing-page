@@ -1,0 +1,12 @@
+.flexRow--top-showcase-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 300px;
+}
+
+.flexRowContent--top-showcase-row {
+  display: flex;
+  justify-content: center;
+}

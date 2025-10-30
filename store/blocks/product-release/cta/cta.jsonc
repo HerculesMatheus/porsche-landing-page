@@ -1,0 +1,17 @@
+{
+  "info-card#cta": {
+    "props": {
+      "id": "info-card-cta",
+      "isFullModeStyle": false,
+      "textPosition": "center",
+      "imageUrl": "assets/images/cta/TURBO-911-CABRIOLET-HERO-DESKTOP-FRONT.jpg",
+      "headline": "MAIS QUE UM CARRO, UM GRITO DE LIBERDADE.",
+      "callToActionText": "LIBERTE SEU 911 TURBO S",
+      "callToActionUrl": "https://www.porsche.com/brazil/pt/models/911/911-turbo-models/911-turbo-s-cabriolet/",
+      "blockClass": "info-card-cta",
+      "textAlignment": "center",
+      "fetchpriority": "auto",
+      "preload": true
+    }
+  }
+}

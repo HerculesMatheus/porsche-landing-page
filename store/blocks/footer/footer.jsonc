@@ -1,0 +1,118 @@
+{
+  "footer": {
+    "blocks": ["footer-layout.desktop", "footer-layout.mobile"]
+  },
+  "footer-layout.desktop": {
+    "children": ["flex-layout.row#footer-desktop"]
+  },
+  "flex-layout.row#footer-desktop": {
+    "children": [
+      "flex-layout.col#footer-desktop-col-1",
+      "flex-layout.col#footer-desktop-col-2",
+      "flex-layout.col#footer-desktop-col-3",
+      "flex-layout.col#footer-desktop-col-4"
+    ],
+    "props": { "blockClass": "footer-row" }
+  },
+  "flex-layout.col#footer-desktop-col-1": {
+    "children": [
+      "rich-text#footer-col-1-item-1",
+      "rich-text#footer-col-1-item-2",
+      "rich-text#footer-col-1-item-3"
+    ],
+    "props": { "blockClass": "footer-col" }
+  },
+  "flex-layout.col#footer-desktop-col-2": {
+    "children": [
+      "rich-text#footer-col-2-item-1",
+      "rich-text#footer-col-2-item-2"
+    ],
+    "props": { "blockClass": "footer-col" }
+  },
+  "flex-layout.col#footer-desktop-col-3": {
+    "children": ["rich-text#footer-col-3-item-1"],
+    "props": { "blockClass": "footer-col" }
+  },
+  "flex-layout.col#footer-desktop-col-4": {
+    "children": ["rich-text#footer-col-4-item-1"],
+    "props": { "blockClass": "footer-col" }
+  },
+
+  "rich-text#footer-col-1-item-1": {
+    "props": {
+      "font": {
+        "desktop": "t-body",
+        "mobile": "t-body"
+      },
+      "text": "MODELOS",
+      "textPosition": "CENTER",
+      "blockClass": "footer-col-item"
+    }
+  },
+  "rich-text#footer-col-1-item-2": {
+    "props": {
+      "font": {
+        "desktop": "t-body",
+        "mobile": "t-body"
+      },
+      "text": "NEWSLETTER",
+      "textPosition": "CENTER",
+      "blockClass": "footer-col-item"
+    }
+  },
+  "rich-text#footer-col-1-item-3": {
+    "props": {
+      "font": {
+        "desktop": "t-body",
+        "mobile": "t-body"
+      },
+      "text": "PROMOÇÕES",
+      "textPosition": "CENTER",
+      "blockClass": "footer-col-item"
+    }
+  },
+  "rich-text#footer-col-2-item-1": {
+    "props": {
+      "font": {
+        "desktop": "t-body",
+        "mobile": "t-body"
+      },
+      "text": "COMPLIANCE",
+      "textPosition": "CENTER",
+      "blockClass": "footer-col-item"
+    }
+  },
+  "rich-text#footer-col-2-item-2": {
+    "props": {
+      "font": {
+        "desktop": "t-body",
+        "mobile": "t-body"
+      },
+      "text": "PARCEIROS",
+      "textPosition": "CENTER",
+      "blockClass": "footer-col-item"
+    }
+  },
+  "rich-text#footer-col-3-item-1": {
+    "props": {
+      "font": {
+        "desktop": "t-body",
+        "mobile": "t-body"
+      },
+      "text": "TRABALHE CONOSCO",
+      "textPosition": "CENTER",
+      "blockClass": "footer-col-item"
+    }
+  },
+  "rich-text#footer-col-4-item-1": {
+    "props": {
+      "font": {
+        "desktop": "t-body",
+        "mobile": "t-body"
+      },
+      "text": "TEST DRIVE",
+      "textPosition": "CENTER",
+      "blockClass": "footer-col-item"
+    }
+  }
+}

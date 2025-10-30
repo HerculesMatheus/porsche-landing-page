@@ -1,0 +1,16 @@
+.imageElement--carousel {
+  object-fit: cover;
+  object-position: bottom;
+}
+.paginationDotsContainer--carousel {
+  display: flex;
+  align-items: center;
+  background-color: #212121;
+  padding: 5px;
+}
+.paginationDot--carousel {
+  background-color: #979797;
+}
+.paginationDot--carousel--isActive {
+  background-color: #f9f9f9;
+}
