@@ -13,5 +13,5 @@
 }
 
 .link--custom-header-link:hover {
-  filter: drop-shadow(0 0 4px #e8e8e8);
+  filter: drop-shadow(0 0 5px #fff);
 }

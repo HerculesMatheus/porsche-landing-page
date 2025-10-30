@@ -1,0 +1,22 @@
+.menuContainerNav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.styledLinkContent--custom-header-link {
+  display: flex;
+  justify-content: flex-end;
+  text-decoration: none;
+  color: #f9f9f9;
+  font-size: 18px;
+  text-transform: uppercase;
+}
+
+.styledLinkContent--custom-header-link:visited {
+  text-decoration: none;
+}
+
+.styledLinkContent--custom-header-link:active {
+  filter: drop-shadow(0 0 4px #fff);
+}

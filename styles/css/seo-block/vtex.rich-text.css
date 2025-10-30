@@ -1,16 +1,38 @@
 .paragraph--seo-block-heading {
   font-family: "Anton SC";
   text-transform: uppercase;
+  font-size: 2.25rem;
   color: #212121;
-  margin: 20px 0;
+  margin: 25px 0;
 }
 
 .paragraph--seo-block-text {
-  font-size: 20px;
+  font-size: 1.25rem;
   font-weight: 400;
   text-transform: uppercase;
   color: #212121;
   line-height: 150%;
   letter-spacing: 3px;
   text-align: justify;
+}
+
+@media (max-width: 768px) {
+  .paragraph--seo-block-heading {
+    font-family: "Anton SC";
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 1.5rem;
+    color: #212121;
+    margin: 25px 0;
+  }
+
+  .paragraph--seo-block-text {
+    font-size: 1rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: #212121;
+    line-height: 120%;
+    letter-spacing: 1.5px;
+    text-align: center;
+  }
 }

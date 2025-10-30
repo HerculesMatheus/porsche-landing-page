@@ -1,8 +1,17 @@
 {
   "store.custom#product-release": {
-    "blocks": ["responsive-layout.desktop"]
+    "blocks": ["responsive-layout.desktop", "responsive-layout.mobile"]
   },
   "responsive-layout.desktop": {
+    "children": [
+      "list-context.image-list#carousel",
+      "flex-layout.row#top-showcase-row",
+      "flex-layout.row#seo-block-row",
+      "info-card#cta",
+      "flex-layout.row#bottom-showcase-row"
+    ]
+  },
+  "responsive-layout.mobile": {
     "children": [
       "list-context.image-list#carousel",
       "flex-layout.row#top-showcase-row",

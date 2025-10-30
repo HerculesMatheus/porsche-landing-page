@@ -14,3 +14,12 @@
   display: flex;
   align-items: center;
 }
+
+@media (max-width: 768px) {
+  .flexRow--custom-header-row-logo .stretchChildrenWidth {
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+}

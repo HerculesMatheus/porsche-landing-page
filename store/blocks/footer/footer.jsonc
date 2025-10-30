@@ -7,14 +7,26 @@
   },
   "flex-layout.row#footer-desktop": {
     "children": [
-      "flex-layout.col#footer-desktop-col-1",
-      "flex-layout.col#footer-desktop-col-2",
-      "flex-layout.col#footer-desktop-col-3",
-      "flex-layout.col#footer-desktop-col-4"
+      "flex-layout.col#footer-col-1",
+      "flex-layout.col#footer-col-2",
+      "flex-layout.col#footer-col-3",
+      "flex-layout.col#footer-col-4"
     ],
     "props": { "blockClass": "footer-row" }
   },
-  "flex-layout.col#footer-desktop-col-1": {
+  "footer-layout.mobile": {
+    "children": ["flex-layout.row#footer-mobile"]
+  },
+  "flex-layout.row#footer-mobile": {
+    "children": [
+      "flex-layout.col#footer-col-1",
+      "flex-layout.col#footer-col-2",
+      "flex-layout.col#footer-col-3",
+      "flex-layout.col#footer-col-4"
+    ],
+    "props": { "blockClass": "footer-row" }
+  },
+  "flex-layout.col#footer-col-1": {
     "children": [
       "rich-text#footer-col-1-item-1",
       "rich-text#footer-col-1-item-2",
@@ -22,18 +34,18 @@
     ],
     "props": { "blockClass": "footer-col" }
   },
-  "flex-layout.col#footer-desktop-col-2": {
+  "flex-layout.col#footer-col-2": {
     "children": [
       "rich-text#footer-col-2-item-1",
       "rich-text#footer-col-2-item-2"
     ],
     "props": { "blockClass": "footer-col" }
   },
-  "flex-layout.col#footer-desktop-col-3": {
+  "flex-layout.col#footer-col-3": {
     "children": ["rich-text#footer-col-3-item-1"],
     "props": { "blockClass": "footer-col" }
   },
-  "flex-layout.col#footer-desktop-col-4": {
+  "flex-layout.col#footer-col-4": {
     "children": ["rich-text#footer-col-4-item-1"],
     "props": { "blockClass": "footer-col" }
   },

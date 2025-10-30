@@ -8,15 +8,15 @@
       "images": [
         {
           "image": "assets/images/slider/TURBO-911-CABRIOLET-HERO-DESKTOP-SIDE.jpg",
-          "mobileImage": "https://storecomponents.vteximg.com.br/arquivos/Class&Style-mobile.png"
+          "mobileImage": "assets/images/slider/TURBO-911-CABRIOLET-HERO-DESKTOP-SIDE.jpg"
         },
         {
           "image": "assets/images/slider/TURBO-911-CABRIOLET-HERO-DESKTOP.jpg",
-          "mobileImage": "https://storecomponents.vteximg.com.br/arquivos/banner-decoration-mobile.png"
+          "mobileImage": "assets/images/slider/TURBO-911-CABRIOLET-HERO-DESKTOP.jpg"
         },
         {
           "image": "assets/images/slider/TURBO-911-CABRIOLET-HERO-DESKTOP-BACK.jpg",
-          "mobileImage": "https://storecomponents.vteximg.com.br/arquivos/banner-decoration-mobile.png"
+          "mobileImage": "assets/images/slider/TURBO-911-CABRIOLET-HERO-DESKTOP-BACK.jpg"
         }
       ]
     }

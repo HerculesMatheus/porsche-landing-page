@@ -13,7 +13,7 @@
     }
   },
   "header-layout.mobile": {
-    "children": ["flex-layout.row#desktop"],
+    "children": ["flex-layout.row#mobile"],
     "props": {
       "blockClass": "custom-header"
     }
@@ -25,6 +25,70 @@
       "justifyContent": "center"
     }
   },
+  "flex-layout.row#mobile": {
+    "children": ["flex-layout.row#header-logo", "menu#drawer"],
+    "props": {
+      "blockClass": "custom-header-container",
+      "justifyContent": "center"
+    }
+  },
+
+  "menu#drawer": {
+    "children": [
+      "menu-item#home-link",
+      "menu-item#product-release-link",
+      "menu-item#login-link"
+    ],
+    "props": {
+      "orientation": "horizontal"
+    }
+  },
+  "menu-item#product-release-link": {
+    "props": {
+      "id": "menu-item",
+      "type": "custom",
+      "highlight": false,
+      "blockClass": "custom-header-link",
+      "itemProps": {
+        "type": "internal",
+        "href": "/porsche-911-turbo-s",
+        "noFollow": false,
+        "tagTitle": "911-turbo-s",
+        "text": "911 turbo s"
+      }
+    }
+  },
+  "menu-item#home-link": {
+    "props": {
+      "id": "menu-item",
+      "type": "custom",
+      "highlight": false,
+      "blockClass": "custom-header-link",
+      "itemProps": {
+        "type": "internal",
+        "href": "/",
+        "noFollow": false,
+        "tagTitle": "home",
+        "text": "home"
+      }
+    }
+  },
+  "menu-item#login-link": {
+    "props": {
+      "id": "menu-item",
+      "type": "custom",
+      "highlight": false,
+      "blockClass": "custom-header-link",
+      "itemProps": {
+        "type": "internal",
+        "href": "/",
+        "noFollow": false,
+        "tagTitle": "login",
+        "text": "login"
+      }
+    }
+  },
+
   "flex-layout.row#header-logo": {
     "children": ["image#store-logo"],
     "props": {
